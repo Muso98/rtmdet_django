@@ -1,0 +1,19 @@
+﻿# Python / venv / OS
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# Dataset/artefaktlar
+BraTS_out_t2f/
+data/
+media/
+checkpoints/
+debug_preds/
+
+# Katta fayllar / vaqtinchaliklar
+*.nii
+*.nii.gz
+*.pt
+*.zip
